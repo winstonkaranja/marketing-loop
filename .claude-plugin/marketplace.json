@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "marketing-loop",
+  "description": "B2B outbound marketing loop for Claude Code.",
+  "owner": {
+    "name": "Winston Ngige",
+    "url": "https://github.com/winstonkaranja"
+  },
+  "plugins": [
+    {
+      "name": "marketing-loop",
+      "description": "Learn, ICP, targeting, content and reply triage, each approved by you. Drafts only; you send.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "prospects": [
+    {
+      "email": "jane.wanjiru@examplesacco.co.ke",
+      "name": "Jane Wanjiru",
+      "role": "HR Manager",
+      "company": "Example Sacco",
+      "company_domain": "examplesacco.co.ke",
+      "industry": "SACCOs",
+      "segment": "Mid-size SACCOs",
+      "source": "research",
+      "notes": "source: https://examplesacco.co.ke/about; new HR Manager Oct 2026; opened 3 branches in 2026.",
+      "hook_source": {
+        "url": "https://examplesacco.co.ke/news",
+        "date": "2026-10-14",
+        "fact": "opened three new branches this year"
+      },
+      "status": "new",
+      "generic_inbox": false
+    }
+  ]
+}

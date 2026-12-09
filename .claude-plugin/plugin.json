@@ -1,0 +1,19 @@
+{
+  "name": "marketing-loop",
+  "version": "0.1.0",
+  "description": "B2B outbound marketing in five approved stages: learn, ideal customer profile, targeting with published emails only, a three-email sequence per prospect, and reply triage. Drafts only; you send.",
+  "author": {
+    "name": "Winston Ngige",
+    "url": "https://github.com/winstonkaranja"
+  },
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "b2b",
+    "outbound",
+    "cold-email",
+    "icp",
+    "prospecting",
+    "kenya"
+  ]
+}

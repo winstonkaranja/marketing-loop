@@ -1,0 +1,9 @@
+{
+  "product": "Signflow, a staff request and approval portal on Microsoft 365",
+  "how_it_works": "Staff fill one form; it routes to the right approvers in order, records who signed what and when, and files the signed PDF.",
+  "price": "KES 450 per staff member per month",
+  "customers": "Acme Bank runs it for its 900 staff",
+  "why_bought": "Leave and salary advance requests waited days for signatures, and auditors asked who approved what.",
+  "website": "signflow.example",
+  "market": "Kenya and East Africa, B2B"
+}

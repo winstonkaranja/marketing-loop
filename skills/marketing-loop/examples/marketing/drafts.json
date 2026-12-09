@@ -1,0 +1,29 @@
+{
+  "drafts": [
+    {
+      "email": "jane.wanjiru@examplesacco.co.ke",
+      "segment": "Mid-size SACCOs",
+      "angle": "trigger_event",
+      "step": 0,
+      "subject": "approvals at example sacco",
+      "body": "Hi Jane,\n\nExample Sacco opened three new branches this year, and with more staff in more places, leave and salary advance requests tend to wait days for the right signature. Signflow routes each request to the right approvers in order and keeps a record of who signed what and when, which is what auditors ask for. I work with the Signflow team in Nairobi. Is this something you own, or should I ask someone else?\n\nIf this isn't relevant, reply \"stop\" and I won't email you again."
+    },
+    {
+      "email": "jane.wanjiru@examplesacco.co.ke",
+      "segment": "Mid-size SACCOs",
+      "angle": "trigger_event",
+      "step": 1,
+      "subject": "approvals at example sacco",
+      "body": "Hi Jane,\n\nOne more detail on staff approvals across your new branches. Acme Bank runs Signflow for its 900 staff, and its HR team now sees every pending request in one place instead of chasing paper. A short walkthrough on Teams takes twenty minutes. Would next week work?\n\nIf this isn't relevant, reply \"stop\" and I won't email you again."
+    },
+    {
+      "email": "jane.wanjiru@examplesacco.co.ke",
+      "segment": "Mid-size SACCOs",
+      "angle": "trigger_event",
+      "step": 2,
+      "subject": "approvals at example sacco",
+      "body": "Hi Jane,\n\nThis is my last note on this. If staff approvals at your branches ever start to slow down, Signflow is there, priced at KES 450 per staff member per month. A one line reply is enough to pick it up again.\n\nIf this isn't relevant, reply \"stop\" and I won't email you again."
+    }
+  ],
+  "posts": []
+}
